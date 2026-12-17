@@ -17,5 +17,9 @@ public class Student implements Runnable {
     @Override
     public void run() {
     	//your code goes here
+        for(Course course : courses){
+            course.registerStudent(this);
+        }
+
     }
 }

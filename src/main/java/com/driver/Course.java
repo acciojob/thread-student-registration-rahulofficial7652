@@ -20,6 +20,7 @@ public class Course {
 
     public synchronized boolean registerStudent(Student student) {
     	//your code goes here
+        return false;
     }
 
     public synchronized void processWaitingList() {
